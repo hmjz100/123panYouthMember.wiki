@@ -8,6 +8,7 @@ Bug 不会修，图 “拿来主义”，除 AI 编写的设置面板外毫无�
 
 - 不仅移除作者(hmjz100)与原作者([保清](https://github.com/Bao-qing/))信息，还在 README 中为私域（微信、QQ）引流  
   甚至将原有的鸣谢内容替换为 Tencent EdgeOne 广告  
+  私域引流：![GreasyFork README](https://github.com/user-attachments/assets/1c6a7955-2a59-43f2-8d1d-7ba382258678)  
   删除鸣谢 hmjz100，替换为保清：https://github.com/QingJ01/123pan_unlock/commit/12315e1c706d468ca37d9119e18e0e1bf0b908a0  
   删除鸣谢保清，替换为广告：https://github.com/QingJ01/123pan_unlock/commit/cd6723b79e8ef136da6d442ea55c1daa622a5b15
 
